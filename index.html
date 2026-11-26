@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Invitación de Cumpleaños - María Osacanoa Medina</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Great+Vibes&family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet" />
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: #070709;
+      color: #f5d77f;
+      font-family: 'Montserrat', sans-serif;
+      display: flex;
+      justify-content: center;
+      min-height: 100vh;
+      padding: 20px 12px;
+      background-image:
+        radial-gradient(circle at 20% 20%, rgba(212, 175, 55, 0.12) 0%, transparent 45%),
+        radial-gradient(circle at 80% 75%, rgba(212, 175, 55, 0.12) 0%, transparent 45%);
+    }
+
+    .card {
+      width: 100%;
+      max-width: 520px;
+      background: linear-gradient(180deg, #0d0d11 0%, #14120d 50%, #0a0a0d 100%);
+      border: 2px solid #d4af37;
+      border-radius: 20px;
+      padding: 32px 22px;
+      text-align: center;
+      box-shadow: 0 0 35px rgba(212, 175, 55, 0.25);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .sparkles {
+      color: #e6c35c;
+      letter-spacing: 8px;
+      font-size: 14px;
+      margin-bottom: 10px;
+      opacity: 0.85;
+    }
+
+    .subtitle {
+      font-family: 'Cinzel', serif;
+      font-size: 1rem;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: #f3d57b;
+      margin-bottom: 6px;
+    }
+
+    .honoree-name {
+      font-family: 'Great Vibes', cursive;
+      font-size: 3.1rem;
+      line-height: 1.15;
+      background: linear-gradient(90deg, #bf953f, #fcf6ba, #b38728, #fbf5b7, #aa771c);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      margin: 8px 0 18px;
+      filter: drop-shadow(0 2px 6px rgba(0, 0, 0, 0.8));
+    }
+
+    .portrait-wrapper {
+      width: 225px;
+      height: 225px;
+      margin: 0 auto 20px;
+      border-radius: 50%;
+      padding: 6px;
+      background: linear-gradient(135deg, #bf953f, #fcf6ba, #aa771c);
+      box-shadow: 0 0 25px rgba(212, 175, 55, 0.45);
+    }
+
+    .portrait-inner {
+      width: 100%;
+      height: 100%;
+      border-radius: 50%;
+      overflow: hidden;
+      border: 3px solid #0d0d11;
+      background-color: #0d0d11;
+    }
+
+    .portrait-inner img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      /* Recorta ligeramente el margen blanco exterior de maria.jpg */
+      transform: scale(1.22);
+      display: block;
+    }
+
+    .age-banner {
+      font-family: 'Cinzel', serif;
+      font-size: 2.3rem;
+      font-weight: 800;
+      letter-spacing: 3px;
+      background: linear-gradient(180deg, #fff2b2 0%, #d4af37 60%, #9c7615 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      margin-bottom: 18px;
+    }
+
+    .date-grid {
+      display: grid;
+      grid-template-columns: 1fr 0.7fr 1fr;
+      border: 1.5px solid #d4af37;
+      border-radius: 10px;
+      margin: 0 auto 20px;
+      background: rgba(212, 175, 55, 0.06);
+      overflow: hidden;
+    }
+
+    .date-cell {
+      padding: 12px 6px;
+      font-family: 'Cinzel', serif;
+      font-weight: 700;
+      font-size: 1.05rem;
+      color: #fce28b;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .date-cell:not(:last-child) {
+      border-right: 1.5px solid #d4af37;
+    }
+
+    .location-box {
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid rgba(212, 175, 55, 0.45);
+      border-radius: 14px;
+      padding: 16px;
+      margin-bottom: 24px;
+    }
+
+    .location-title {
+      font-family: 'Cinzel', serif;
+      font-size: 0.95rem;
+      font-weight: 700;
+      color: #d4af37;
+      text-transform: uppercase;
+      letter-spacing: 1.5px;
+      margin-bottom: 4px;
+    }
+
+    .location-text {
+      font-size: 1rem;
+      font-weight: 600;
+      color: #fff6d6;
+      line-height: 1.45;
+    }
+
+    .location-ref {
+      display: block;
+      font-size: 0.88rem;
+      font-weight: 400;
+      color: #e0c16c;
+      margin-top: 3px;
+      margin-bottom: 14px;
+    }
+
+    .local-photo {
+      width: 100%;
+      max-height: 260px;
+      border-radius: 10px;
+      border: 1.5px solid #d4af37;
+      overflow: hidden;
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.6);
+    }
+
+    .local-photo img {
+      width: 100%;
+      height: 260px;
+      object-fit: cover;
+      display: block;
+    }
+
+    .divider {
+      height: 1px;
+      background: linear-gradient(90deg, transparent, #d4af37, transparent);
+      margin: 22px 0;
+    }
+
+    .orchestra-section {
+      margin-top: 10px;
+    }
+
+    .orchestra-tag {
+      font-size: 0.82rem;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      color: #e0c16c;
+      margin-bottom: 6px;
+    }
+
+    .orchestra-name {
+      font-family: 'Cinzel', serif;
+      font-size: 1.35rem;
+      font-weight: 700;
+      color: #fce28b;
+      margin-bottom: 14px;
+    }
+
+    .orchestra-banner {
+      width: 100%;
+      border-radius: 14px;
+      border: 1.5px solid #d4af37;
+      overflow: hidden;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.65);
+    }
+
+    .orchestra-banner img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    .footer-note {
+      margin-top: 22px;
+      font-size: 0.9rem;
+      color: #d9be75;
+      font-style: italic;
+    }
+
+    @media (max-width: 420px) {
+      .honoree-name {
+        font-size: 2.5rem;
+      }
+      .portrait-wrapper {
+        width: 190px;
+        height: 190px;
+      }
+      .age-banner {
+        font-size: 1.95rem;
+      }
+      .date-cell {
+        font-size: 0.92rem;
+      }
+      .local-photo,
+      .local-photo img {
+        height: 210px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <div class="sparkles">✦ ✧ ★ ✧ ✦</div>
+    <p class="subtitle">Te invito a mi cumpleaños</p>
+    <h1 class="honoree-name">María Osacanoa Medina</h1>
+
+    <div class="portrait-wrapper">
+      <div class="portrait-inner">
+        <img src="maria.jpg" alt="María Osacanoa Medina" />
+      </div>
+    </div>
+
+    <div class="age-banner">64 AÑOS</div>
+
+    <div class="date-grid">
+      <div class="date-cell">Noviembre</div>
+      <div class="date-cell">28</div>
+      <div class="date-cell">1:00 PM</div>
+    </div>
+
+    <div class="location-box">
+      <div class="location-title">Lugar</div>
+      <p class="location-text">
+        Av. Huaytapallana 582
+        <span class="location-ref">(Ref. 3 Esquinas – Uñas)</span>
+      </p>
+      <div class="local-photo">
+        <img src="local.jpg" alt="Fachada del local en Av. Huaytapallana 582" />
+      </div>
+    </div>
+
+    <div class="divider"></div>
+
+    <section class="orchestra-section">
+      <p class="orchestra-tag">Ameniza en vivo</p>
+      <h2 class="orchestra-name">La Gran Premier del Perú</h2>
+      <div class="orchestra-banner">
+        <img src="orquesta.jpg" alt="La Gran Premier del Perú" />
+      </div>
+    </section>
+
+    <p class="footer-note">¡Te esperamos para celebrar juntos este día tan especial!</p>
+  </main>
+</body>
+</html>
